@@ -98,3 +98,5 @@ if(!$in_layout): ?>
 </p>
 </div>
 <?php endif; ?>
+<!-- Updated by collaborator account -->
+
